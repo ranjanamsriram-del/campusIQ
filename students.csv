@@ -1,0 +1,5 @@
+ID,Name,Age,Course,Marks,Attendance,Grade,Scholarship,Risk,Fee
+120,Ranjana,19,AI,99.0,93.0,A+,Eligible,Safe,8000
+7,sandy,18,Cloud Computing,76.0,43.0,A,Not Eligible,At Risk,6500
+123,Rishika,19,Data Science,99.0,97.0,A+,Eligible,Safe,7000
+169206,golu,76,Cyber Security,30.0,99.0,Fail,Not Eligible,At Risk,6000

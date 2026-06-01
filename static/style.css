@@ -1,0 +1,139 @@
+body{
+
+    background: linear-gradient(
+        to right,
+        #eef2ff,
+        #f8fafc
+    );
+
+    font-family: Arial, sans-serif;
+}
+
+/* ================================= */
+/* HEADINGS */
+/* ================================= */
+
+h1,h2,h3,h4{
+
+    color:#1e3a8a;
+
+    font-weight:bold;
+}
+
+/* ================================= */
+/* HOME PAGE BOX */
+/* ================================= */
+
+.home-box{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* ================================= */
+/* BUTTONS */
+/* ================================= */
+
+.btn{
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    transform:scale(1.03);
+}
+
+/* ================================= */
+/* TABLES */
+/* ================================= */
+
+.table{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+th{
+
+    background:#1e3a8a !important;
+
+    color:white;
+}
+
+td{
+
+    vertical-align:middle;
+}
+
+/* ================================= */
+/* FORMS */
+/* ================================= */
+
+.form-control{
+
+    border-radius:10px;
+
+    padding:12px;
+}
+
+select{
+
+    border-radius:10px !important;
+}
+
+/* ================================= */
+/* CARDS */
+/* ================================= */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+}
+
+/* ================================= */
+/* IMAGES */
+/* ================================= */
+
+img{
+
+    border-radius:20px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* ================================= */
+/* LIST ITEMS */
+/* ================================= */
+
+.list-group-item{
+
+    border-radius:10px !important;
+
+    margin-bottom:10px;
+}
